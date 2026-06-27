@@ -1,0 +1,32 @@
+{
+  "name": "@start-win/social-mcp",
+  "version": "1.0.0",
+  "description": "Serveur MCP pour publier et programmer des posts via Social by Start-Win",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RobinCouet/social-mcp.git"
+  },
+  "bin": {
+    "social-mcp": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "social-media",
+    "start-win"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  }
+}
